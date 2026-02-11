@@ -28,7 +28,7 @@
   "dependencies": {
     "@story-protocol/core-sdk": "1.4.0-rc.2",
     "@supabase/supabase-js": "^2.58.0",
-    "axios": "^1.12.2",
+    "axios": "^1.13.5",
     "dotenv": "^16.4.7",
     "express": "^5.1.0",
     "multiformats": "^9.9.0",
